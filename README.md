@@ -32,9 +32,9 @@ Download rvm
 \curl -sSL https://get.rvm.io | bash -s stable --rails
 ```
 
-Install ruby 2.6.5
+Install ruby 4.1.0
 ```sh
-rvm install 2.6.5
+rvm install 4.1.0
 ```
 
 Install rails

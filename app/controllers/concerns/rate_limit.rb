@@ -65,7 +65,7 @@ module RateLimit
   end
 
   def client_key
-    requester_ip = request.env['REMOTE_IP']
+    requester_ip = request.remote_ip
 
     "#{requester_ip}_counter"
   end
