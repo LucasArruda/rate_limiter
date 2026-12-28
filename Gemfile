@@ -5,7 +5,7 @@ ruby '3.2.3'
 
 gem 'rails', '~> 6.1.7', '>= 6.1.7.10'
 gem 'pg', '>= 0.18', '< 2.0'
-gem 'puma', '~> 5.6', '>= 5.6.9'
+gem 'puma', '~> 7.2'
 gem 'sass-rails', '>= 6'
 gem 'uglifier', '>= 1.3.0'
 gem 'coffee-rails', '~> 4.2'
