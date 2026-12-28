@@ -1,4 +1,4 @@
-FROM ruby:3.2.3
+FROM ruby:4.1
 RUN apt-get update -qq && apt-get install -y nodejs postgresql-client
 RUN mkdir /rate_limiter
 WORKDIR /rate_limiter
